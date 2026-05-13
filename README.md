@@ -108,7 +108,7 @@ http://localhost:8080/FoodApp
 
 ## 👨‍💻 Author
 
-**Veera Pathiran**
+**Akash Raj P**
 Aspiring Full Stack Developer
 
 ---
